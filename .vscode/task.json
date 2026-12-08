@@ -10,7 +10,7 @@
     {
       "label": "Git: Carica forzato su GitHub",
       "type": "shell",
-      "command": "git add . && git commit -m \"sync\" ; git push --force origin main",
+      "command": "git add . && git commit -m - ; git push --force origin main",
       "problemMatcher": []
     }
   ]
