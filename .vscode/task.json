@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Git: Scarica forzato da GitHub",
+      "type": "shell",
+      "command": "git fetch origin && git reset --hard origin/main",
+      "problemMatcher": []
+    },
+    {
+      "label": "Git: Carica forzato su GitHub",
+      "type": "shell",
+      "command": "git add . && git commit -m \"sync\" ; git push --force origin main",
+      "problemMatcher": []
+    }
+  ]
+}
